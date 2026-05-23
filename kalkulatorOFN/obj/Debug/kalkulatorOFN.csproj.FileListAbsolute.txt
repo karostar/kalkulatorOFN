@@ -1,0 +1,10 @@
+C:\Users\gregs\source\repos\kalkulatorOFN\kalkulatorOFN\bin\Debug\kalkulatorOFN.exe.config
+C:\Users\gregs\source\repos\kalkulatorOFN\kalkulatorOFN\bin\Debug\kalkulatorOFN.exe
+C:\Users\gregs\source\repos\kalkulatorOFN\kalkulatorOFN\bin\Debug\kalkulatorOFN.pdb
+C:\Users\gregs\source\repos\kalkulatorOFN\kalkulatorOFN\obj\Debug\kalkulatorOFN.csproj.AssemblyReference.cache
+C:\Users\gregs\source\repos\kalkulatorOFN\kalkulatorOFN\obj\Debug\kalkulatorOFN.Form1.resources
+C:\Users\gregs\source\repos\kalkulatorOFN\kalkulatorOFN\obj\Debug\kalkulatorOFN.Properties.Resources.resources
+C:\Users\gregs\source\repos\kalkulatorOFN\kalkulatorOFN\obj\Debug\kalkulatorOFN.csproj.GenerateResource.cache
+C:\Users\gregs\source\repos\kalkulatorOFN\kalkulatorOFN\obj\Debug\kalkulatorOFN.csproj.CoreCompileInputs.cache
+C:\Users\gregs\source\repos\kalkulatorOFN\kalkulatorOFN\obj\Debug\kalkulatorOFN.exe
+C:\Users\gregs\source\repos\kalkulatorOFN\kalkulatorOFN\obj\Debug\kalkulatorOFN.pdb
